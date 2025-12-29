@@ -1,7 +1,7 @@
 {
-  "name": "skillstash",
+  "name": "galligan-skillstash",
   "owner": {
-    "name": "Skillstash"
+    "name": "galligan"
   },
   "metadata": {
     "description": "Skillstash plugin marketplace",
@@ -14,7 +14,7 @@
       "description": "Skillstash workflows and skills for authoring agent skills",
       "version": "0.1.0",
       "author": {
-        "name": "Skillstash"
+        "name": "galligan"
       }
     }
   ]

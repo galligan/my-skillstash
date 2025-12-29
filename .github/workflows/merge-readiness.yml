@@ -12,8 +12,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: ./.github/actions/setup
+      - uses: galligan/skillstash/.github/actions/setup@main
 
-      - uses: ./.github/actions/merge-readiness
+      - uses: galligan/skillstash/.github/actions/merge-readiness@main
         with:
           github-token: ${{ github.token }}

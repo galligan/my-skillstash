@@ -1,0 +1,19 @@
+name: Release Skills
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "skills/**"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: galligan/skills-packager@v1
+        with:
+          github-token: ${{ github.token }}

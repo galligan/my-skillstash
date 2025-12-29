@@ -13,8 +13,8 @@ jobs:
         with:
           fetch-depth: 0
 
-      - uses: ./.github/actions/setup
+      - uses: galligan/skillstash/.github/actions/setup@main
 
-      - uses: ./.github/actions/create-skill
+      - uses: galligan/skillstash/.github/actions/create-skill@main
         with:
           github-token: ${{ github.token }}

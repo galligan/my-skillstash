@@ -5,33 +5,18 @@ pre-commit:
   parallel: true
   commands:
     lockfile:
-      run: bun install --frozen-lockfile > /dev/null 2>&1 || (echo "❌ bun.lock is out of sync. Run 'bun install' and commit the updated lockfile." && exit 1)
+      run: bun install --frozen-lockfile > /dev/null 2>&1 || (echo "[error] Lockfile mismatch - bun.lock does not match package.json. Run 'bun install' to update the lockfile, then stage and commit it." && exit 1)
       skip:
         - merge
         - rebase
 
     lint-md:
       glob: "*.md"
-      run: bun run lint:md:fix && git add {staged_files}
+      run: bunx markdownlint-cli2 --fix {staged_files} && git add {staged_files}
 
     validate-skills:
       glob: "skills/**/*.md"
-      run: bun run validate
-      skip:
-        - merge
-        - rebase
-
-pre-push:
-  parallel: true
-  commands:
-    typecheck:
-      run: bun run --filter '@skillstash/core' typecheck
-      skip:
-        - merge
-        - rebase
-
-    test:
-      run: bun run --filter '@skillstash/core' test
+      run: bunx @skillstash/core validate
       skip:
         - merge
         - rebase

@@ -1,13 +1,12 @@
 {
   "enabledPlugins": {
-    "skillstash@skillstash": true,
-    "typescript-lsp@claude-plugins-official": true
+    "my-skills@galligan-skillstash": true
   },
   "extraKnownMarketplaces": {
-    "skillstash": {
+    "galligan-skillstash": {
       "source": {
         "source": "github",
-        "repo": "galligan/skillstash"
+        "repo": "galligan/my-skillstash"
       }
     }
   },

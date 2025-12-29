@@ -52,7 +52,7 @@ validation:
 # Agent configuration
 agents:
   # Default agent used for all roles unless overridden below.
-  default: claude             # claude | codex
+  default: claude # claude | codex
   # Role-specific overrides. Use "default" to inherit from agents.default.
   roles:
     research: default

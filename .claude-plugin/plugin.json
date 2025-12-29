@@ -1,9 +1,9 @@
 {
-  "name": "skillstash",
+  "name": "my-skills",
   "description": "Skillstash workflows and skills for authoring agent skills",
   "version": "0.1.0",
   "author": {
-    "name": "Skillstash"
+    "name": "galligan"
   },
   "commands": [
     "./commands/"

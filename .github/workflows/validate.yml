@@ -1,0 +1,20 @@
+name: Validate Skills
+
+on:
+  pull_request:
+    paths:
+      - "skills/**"
+  push:
+    branches: [main]
+    paths:
+      - "skills/**"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: galligan/skillstash/.github/actions/setup@main
+
+      - uses: galligan/skillstash/.github/actions/validate@main
